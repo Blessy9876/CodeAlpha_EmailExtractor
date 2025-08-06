@@ -1,0 +1,3 @@
+Hello team,
+Please contact support@example.com or hr.department@company.org.
+You can also reach john.doe123@school.edu for internship queries.
